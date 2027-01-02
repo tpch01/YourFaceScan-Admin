@@ -19,7 +19,6 @@ const PerfilSeccion: React.FC = () => {
 
   const handleSubmit = async () => {
     try {
-      console.log("Datos enviados:", { ...formData });
       // Aquí iría la lógica para enviar los datos a una API
     } catch (error) {
       console.error("Error al enviar los datos:", error);
